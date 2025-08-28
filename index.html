@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora de Combustível</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Calculadora</h1>
+
+    <form id="formCombustivel" action="calcular.php" method="POST" novalidate>
+      <div class="campo">
+        <label for="alcool">Preço do Álcool (R$ por litro)</label>
+        <input type="text" id="alcool" name="alcool" placeholder="Ex.: 3.49" required>
+        <small class="erro" id="erroAlcool"></small>
+      </div>
+
+      <div class="campo">
+        <label for="gasolina">Preço da Gasolina (R$ por litro)</label>
+        <input type="text" id="gasolina" name="gasolina" placeholder="Ex.: 5.19" required>
+        <small class="erro" id="erroGasolina"></small>
+      </div>
+
+      <button type="submit">Calcular</button>
+    </form>
+
+    <p class="dica">Dica: Se álcool/gasolina < 0.7 ? Álcool; se ? 0.7 ? Gasolina.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
